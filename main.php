@@ -1,0 +1,5 @@
+<?php
+
+// funcoes em PHP
+
+?>
